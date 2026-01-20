@@ -1,0 +1,12 @@
+# AI Memory System Configuration
+
+user:
+  name: "Kong"
+  workspace: "/home/kong/Desktop/TestAgent"
+
+memory:
+  auto_git_commit: true
+
+vector_search:
+  enabled: false
+  db_path: "./chroma_db"
